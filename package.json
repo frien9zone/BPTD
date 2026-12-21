@@ -1,0 +1,12 @@
+{
+  "name": "bptd-donation-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Сторінка донату на медичну допомогу та евакуацію поранених",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node backend/server.mjs"
+  }
+}
